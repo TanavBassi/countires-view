@@ -11,7 +11,7 @@ function App() {
         return response.json();
       })
       .then((data) => setCountries(data))
-      .catch((err) => console.error(err.message));
+      .catch((err) => console.error("Error fetching data:"));
   }, []);
 
   return (
